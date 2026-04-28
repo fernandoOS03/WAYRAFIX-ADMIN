@@ -4,8 +4,8 @@ dist/
 build/
 
 *.env
-.env.*
 
 # OS
 .DS_Store
 Thumbs.db
+config.bat
